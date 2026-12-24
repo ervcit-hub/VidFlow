@@ -1,0 +1,16 @@
+{
+  "name": "nodeJsVidFlow",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "prettier": "3.0.3"
+  }
+}
